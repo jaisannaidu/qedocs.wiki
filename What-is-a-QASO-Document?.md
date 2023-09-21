@@ -2,7 +2,7 @@
 
 ### Purpose Statement
 
-It's an official test document that declares the completion of testing. This declaration is recorded and referred to if required after the 
+QASO Document is an official test document that declares the completion of testing. This declaration is recorded and referred to if required after the 
 release. The test document will comprise of all test metrics, such as:
 
 * List of all features & capabilities tested
