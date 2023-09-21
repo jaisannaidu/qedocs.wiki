@@ -4,5 +4,6 @@ _I will be authoring several quality engineering documentation that I generally 
 
 ## List of Documentation
 1. [What is a QASO Document?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document%3F)
+2. [Sample Test Strategy](https://github.com/jaisannaidu/qedocs/wiki/Sample-Test-Strategy)
 
 
