@@ -27,32 +27,43 @@ _**The purpose of this document is to provide an overall test strategy.**_
     * This practice will ensure that no disruptions are introduced due to failing tests or broken builds.
   * If tests are broken due to assertion mismatch or change, then the QE or the Engineer should take responsibility for fixing the broken test and push it as part of their overall code push
 
-## Testing Approach
-
-![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
-
+## SDLC Testing Approach
 _**Tests create a feedback loop that informs the developer whether the product is working or not. The ideal feedback loop has several properties**_
-* It's fast. 
-  * No developer wants to wait hours or days to find out if their change works. 
-  * Sometimes the change does not work - nobody is perfect - and the feedback loop needs to run multiple times. 
-  * A faster feedback loop leads to faster fixes. 
+* It's fast
+  * No developer wants to wait hours or days to find out if their change works.
+  * Sometimes the change does not work - nobody is perfect - and the feedback loop needs to run multiple times.
+  * A faster feedback loop leads to faster fixes.
   * If the loop is fast enough, developers may even run tests before checking in a change.
 
-* It's reliable.
+* It's reliable
   * No developer wants to spend hours debugging a test, only to find out it was a flaky test. 
-  * Flaky tests reduce the developer's trust in the test, and as a result, flaky tests are often ignored, even when they find real product 
-issues. 
-* It isolates failures.
+  * Flaky tests reduce the developer's trust in the test, and as a result, flaky tests are often ignored, even when they find real product issues.
+
+* It isolates failures
   * To fix a bug, developers need to find the specific lines of code causing the bug.
   * When a product contains millions of lines of codes, and the bug could be anywhere, it's like trying to find a needle in a haystack.
-* Unit testing 
+
+* Unit testing
   * As a team, we want to focus 70% of our testing via unit tests. Here is why:
     * Unit tests take a small piece of the product and test that piece in isolation. They tend to create that ideal feedback loop.
-    * Unit tests are fast. We only need to build a small unit to test it, and the tests also tend to be rather small. In fact, one-tenth of a 
-second is considered slow for unit tests.
-    * Unit tests are reliable. Simple systems and small units in general tend to suffer much less from flakiness. Furthermore, best 
-practices for unit testing, in particular, practices related to hermetic tests, will remove flakiness entirely.
+    * Unit tests are fast. We only need to build a small unit to test it, and the tests also tend to be rather small. In fact, one-tenth of a second is considered slow for unit tests.
+    * Unit tests are reliable. Simple systems and small units in general tend to suffer much less from flakiness. Furthermore, best practices for unit testing, in particular, practices related to hermetic tests, will remove flakiness entirely.
       * A hermetic test is a test that is completely self-sufficient. It is fully independent, therefore every time a test is run, you are absolutely sure that a failure is a real failure and had nothing to do with a dependency going wrong.
     * Unit tests isolate failures. Even if a product contains millions of lines of code, if a unit test fails, you only need to search for that 
-small unit under test to find the bug. 
+small unit under test to find the bug.
 
+* Integration Testing
+  * Unit tests do have one major disadvantage, even if the units work well in isolation, you do not know if they work well together. This is the reason we want to focus 20% of our testing via integration testing and this is why:
+    * An integration test takes a small group of units, often two units, and tests their behavior as a whole, verifying that they coherently work together.
+    * If two units do not integrate properly, why write an end-to-end test when you can write a much smaller, more focused integration test that will detect the same bug? 
+    * While you do need to think larger, you only need to think a little larger to verify that units work together.
+
+* End-to-End Testing
+  * Even with both unit tests and integration tests, we will have a small number (10%) of end-to-end tests to verify the stack as a whole. To find the right balance between all three test types, the best visual aid to use is the testing pyramid below.
+    * End-to-end testing is a Software testing methodology to test an application flow from start to end.
+    * The purpose of End-to-end testing is to simulate the real user scenario and validate the system under test and its components for integration and data integrity.
+    * It is performed from start to finish under real-world scenarios like communication of the application with hardware, network, database, and other applications.
+    * The main reason for carrying out this testing is to determine various dependencies of an application as well as ensuring that accurate information is communicated between various system components. 
+    * It is usually performed after the completion of functional and system testing of any application.
+
+![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
