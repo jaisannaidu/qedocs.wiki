@@ -10,7 +10,7 @@ _**The purpose of this document is to provide an overall test strategy.**_
   * SonarCube Code Coverage to be 80% or higher
   * Establish continuous security testing as part of CI/CD. CST consists of software composition analysis (SCA) and static application security testing (SAST). SCA checks which libraries your application uses and looks for vulnerabilities in their repositories.
 
-### Simplified Team SDLC Goals & Best Practices
+### Simplified SDLC Team Goals & Best Practices
 * All PRs go through unit/integration level testing via CI/CD once it's checked in and before it's merged to master.
 * Code can not be merged into the master branch if tests are failing in the dev branch.
 * Unit/Integration tests need to be 100% passing before a build is generated
@@ -67,7 +67,7 @@ small unit under test to find the bug.
     * It is usually performed after the completion of functional and system testing of any application.
     * ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
 
-## Overall Agile SDLC Testing Break-Down Steps
+## Agile SDLC Testing Break-Down Steps
 _**These steps are specifically designed for Agile Scrum or Kanban.**_
 
 _SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner | PM = Product Manager | PJM = Project Manager_
@@ -75,14 +75,14 @@ _SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner |
 * SE will implement Unit and Integration tests
 * SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI against their local build
 * SQE will perform manual verification for obvious defects using identified use cases provided by PO.
-* SQE will verify all acceptance criteria for the feature has met as described in the Story.
+* SQE will verify all acceptance criteria for the feature have been met as described in the Story.
 * SQE will perform full stack automation tests using API/UI Automation Tools.
 * SQE will perform all unautomable manual tests as part of full integration testing.
 * SE will fix all defects deemed high priority/severity by PO or SQE.
 * SQE will validate all defects and close them out in TFS/JIRA.
 * SE/SQE will ensure that all unit, integration & E2E automation tests are passing 100%.
-* UI/UX/PO/SE/SQE should review the final UI design, usability and feature implementation for feature complete.
-* SQE will setup exploratory testing for the team, business partners, and all interested stakeholders for acceptance of all major features.
+* UI/UX/PO/SE/SQE should review the final UI design, usability, and features implemented for the feature complete.
+* SQE will set up exploratory testing for the team, business partners, and all interested stakeholders for acceptance of all major features.
 * SQE QA signs off on feature testing by publishing the QASO Document.
 * PO accepts feature complete.
 * PM signs off on the feature complete.
