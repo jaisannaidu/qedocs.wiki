@@ -66,4 +66,5 @@ small unit under test to find the bug.
     * The main reason for carrying out this testing is to determine various dependencies of an application as well as ensuring that accurate information is communicated between various system components. 
     * It is usually performed after the completion of functional and system testing of any application.
 
-![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
+* ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
+
