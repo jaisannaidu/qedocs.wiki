@@ -31,4 +31,11 @@
 
 ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
 
+### Tests create a feedback loop that informs the developer whether the product is working or not. The ideal feedback loop has several properties
+* It's fast. 
+  * No developer wants to wait hours or days to find out if their change works. 
+  * Sometimes the change does not work - nobody is perfect - and the feedback loop needs to run multiple times. 
+  * A faster feedback loop leads to faster fixes. 
+  * If the loop is fast enough, developers may even run tests before checking in a change. 
+
 
