@@ -75,22 +75,22 @@ _SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner |
 1. SE will implement & execute Unit and Integration tests as part of feature implementation
 1. SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI (or any other tools) against their local build
 1. SQE will perform exploratory manual tests to verify for obvious defects using identified use cases provided by PO.
-  * If additional tests are identified, then those will be added to the regression suite
+  1. If additional tests are identified, then those will be added to the regression suite
 1. SQE will verify all acceptance criteria for the feature have been met as described in the Story.
-  * If additional functional behavior(s) are identified, then SE/SQE/PO are to meet and discuss those to ensure that scope creep did not occur.
+  1. If additional functional behavior(s) are identified, then SE/SQE/PO are to meet and discuss those to ensure that scope creep did not occur.
 1. SQE will perform full stack automation tests using API/UI Automation Tools.
 1. SQE will also perform all non-automated manual tests as part of full integration testing.
 1. SQE will perform security, performance, localization, accessibility, and any other integration tests that require a specific setup or test environment.
 1. SQE will verify UI tests against all supported latest browsers, mobile devices, and in different resolutions.
 1. SE will fix all defects deemed high priority/severity by PO or SQE.
-  * When the defect threshold goes above 10 or more, SQE is to set up a meeting with the PO, SE, and PM to review and prioritize them. 
+  1. When the defect threshold goes above 10 or more, SQE is to set up a meeting with the PO, SE, and PM to review and prioritize them. 
 1. SQE will validate all defects and close them out in TFS/JIRA.
-  * Unless the defect is not fixed or partially fixed, then SQE will re-open the defect and inform the SE.
+  1. Unless the defect is not fixed or partially fixed, then SQE will re-open the defect and inform the SE.
 1. SE/SQE will ensure that all unit, integration & E2E automation tests are passing 100%.
 1. UI/UX/PO/SE/SQE should review the final UI design, usability, and features implemented for the feature complete.
-  * If there are UI/Functional discrepancies, then additional decisions are to be made by the designers/PO.
+  1. If there are UI/Functional discrepancies, then additional decisions are to be made by the designers/PO.
 1. SQE will set up exploratory testing for the team, business partners, and all interested stakeholders for acceptance of all major features.
-  * Any defects that are found during this session will be reviewed by the SQE and PO.
+  1. Any defects that are found during this session will be reviewed by the SQE and PO.
 1. SQE QA signs off on feature testing by publishing the QASO Document.
 1. PO accepts feature complete.
 1. PM signs off on the feature complete.
