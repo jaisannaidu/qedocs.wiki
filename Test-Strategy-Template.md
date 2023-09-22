@@ -42,11 +42,9 @@ _**Tests create a feedback loop that informs the developer whether the product i
   * No developer wants to spend hours debugging a test, only to find out it was a flaky test. 
   * Flaky tests reduce the developer's trust in the test, and as a result, flaky tests are often ignored, even when they find real product 
 issues. 
-
 * It isolates failures.
   * To fix a bug, developers need to find the specific lines of code causing the bug.
   * When a product contains millions of lines of codes, and the bug could be anywhere, it's like trying to find a needle in a haystack.
-
 * Unit testing 
   * As a team, we want to focus 70% of our testing via unit tests. Here is why:
     * Unit tests take a small piece of the product and test that piece in isolation. They tend to create that ideal feedback loop.
