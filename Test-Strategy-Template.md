@@ -12,13 +12,20 @@
 
 ### Simplified Team SDLC Goals
 * All PRs go through unit/integration level testing via CI/CD once it's checked in and before it's merged to master.
-* Code can not be merged into master branch if tests are failing in dev branch.
+* Code can not be merged into the master branch if tests are failing in the dev branch.
 * Unit/Integration tests need to be 100% passing before a build is generated
-* The latest version of the code is built. 
-* This version is then deployed to the team's testing environment. 
-* All automated regression end-to-end, performance, and security tests are then executed against this testing environment. 
-* Once the tests are completed successfully, an email or a cloud dashboard report summarizing the test results is sent to the team.
-* If tests are failing it is team's daily priority to investigate immediately and fix the defects or fix the failing scripts.
-* Feature code check-ins to "Master" should be frozen until tests are passing 100% again, unless it contains defect fixes.
+  * The latest version of the code is built. 
+  * This version is then deployed to the team's testing environment. 
+  * All automated regression end-to-end, performance, and security tests are then executed against this testing environment. 
+    * Once the tests are completed successfully, an email or a cloud dashboard report summarizing the test results is sent to the team.
+    * If tests are failing it is the team's daily priority to investigate immediately and fix the defects or fix the failing scripts.
+* Feature code check-ins to "Master" should be frozen until tests pass 100% again.
+  * Only defect fixes should be checked in to fix the broken build.
+* This is a continuous cycle that repeats itself from the top.
+  * In order to maintain a continuous cycle engineers who contribute code to the dev branch are encouraged to run fully automated regressions locally before checking in their code or perform manual verifications if the fix is minor.
+    * They can always generate a branch and let the QEs responsible for the fix or the feature pull the branch locally and run automated/manual verification.
+    * This practice will ensure that no disruptions are introduced due to failing tests or broken builds.
+  * If tests are broken due to assertion mismatch or change, then the QE or the Engineer should take responsibility for fixing the broken test and push it as part of their overall code push
+
 
 
