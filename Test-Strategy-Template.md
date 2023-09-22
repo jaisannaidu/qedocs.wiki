@@ -1,5 +1,5 @@
 ## Scope and Overview
-The purpose of this document is to provide an overall test strategy.
+_**The purpose of this document is to provide an overall test strategy.**_
 * The test strategy should spell out why and how each of the many components will be tested in the overall infrastructure.
 * The end goal of our strategy is to perform:
   * Frequent end-to-end automated regressions to determine the health of overall production environments.
@@ -31,7 +31,7 @@ The purpose of this document is to provide an overall test strategy.
 
 ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
 
-Tests create a feedback loop that informs the developer whether the product is working or not. The ideal feedback loop has several properties
+_**Tests create a feedback loop that informs the developer whether the product is working or not. The ideal feedback loop has several properties**_
 * It's fast. 
   * No developer wants to wait hours or days to find out if their change works. 
   * Sometimes the change does not work - nobody is perfect - and the feedback loop needs to run multiple times. 
