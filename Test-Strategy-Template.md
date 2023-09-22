@@ -10,7 +10,7 @@
   * SonarCube Code Coverage to be 80% or higher
   * Establish continuous security testing as part of CI/CD. CST consists of software composition analysis (SCA) and static application security testing (SAST). SCA checks which libraries your application uses and looks for vulnerabilities in their repositories.
 
-### Simplified Team SDLC Goals
+### Simplified Team SDLC Goals & Best Practices
 * All PRs go through unit/integration level testing via CI/CD once it's checked in and before it's merged to master.
 * Code can not be merged into the master branch if tests are failing in the dev branch.
 * Unit/Integration tests need to be 100% passing before a build is generated
@@ -27,5 +27,8 @@
     * This practice will ensure that no disruptions are introduced due to failing tests or broken builds.
   * If tests are broken due to assertion mismatch or change, then the QE or the Engineer should take responsibility for fixing the broken test and push it as part of their overall code push
 
+## Testing Approach
+
+![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
 
 
