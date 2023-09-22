@@ -58,7 +58,7 @@ small unit under test to find the bug.
     * If two units do not integrate properly, why write an end-to-end test when you can write a much smaller, more focused integration test that will detect the same bug? 
     * While you do need to think larger, you only need to think a little larger to verify that units work together.
 
-* End-to-End Testing
+* End-to-End(E2E) Testing
   * Even with both unit tests and integration tests, we will have a small number (10%) of end-to-end tests to verify the stack as a whole. To find the right balance between all three test types, the best visual aid to use is the testing pyramid below.
     * End-to-end testing is a Software testing methodology to test an application flow from start to end.
     * The purpose of End-to-end testing is to simulate the real user scenario and validate the system under test and its components for integration and data integrity.
@@ -67,3 +67,25 @@ small unit under test to find the bug.
     * It is usually performed after the completion of functional and system testing of any application.
     * ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
 
+## Overall Agile SDLC Testing Break-Down Steps
+SE = Software Engineer
+SQE = Software Quality Engineer
+PO = Product Owner
+PM = Product Manager
+PJM = Project Manager
+
+* SE will implement Unit and Integration tests
+* SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI against their local build
+* SQE will perform manual verification for obvious defects using identified use cases provided by PO.
+* SQE will verify all acceptance criteria for the feature has met as described in the Story.
+* SQE will perform full stack automation tests using API/UI Automation Tools.
+* SQE will perform all unautomable manual tests as part of full integration testing.
+* SE will fix all defects deemed high priority/severity by PO or SQE.
+* SQE will validate all defects and close them out in TFS/JIRA.
+* SE/SQE will ensure that all unit, integration & E2E automation tests are passing 100%.
+* UI/UX/PO/SE/SQE should review the final UI design, usability and feature implementation for feature complete.
+* SQE will setup exploratory testing for the team, business partners, and all interested stakeholders for acceptance of all major features.
+* SQE QA signs off on feature testing by publishing the QASO Document.
+* PO accepts feature complete.
+* PM signs off on the feature complete.
+* PJM communicates feature complete sign-off to all stakeholders
