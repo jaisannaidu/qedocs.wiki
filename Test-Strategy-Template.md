@@ -75,7 +75,7 @@ _SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner |
 1. SE will implement & execute Unit and Integration tests as part of feature implementation
 1. SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI (or any other tools) against their local build
 1. SQE will perform exploratory manual tests to verify for obvious defects using identified use cases provided by PO.
-  1. If additional tests are identified, then those will be added to the regression suite
+  * If additional tests are identified, then those will be added to the regression suite
 1. SQE will verify all acceptance criteria for the feature have been met as described in the Story.
   1. If additional functional behavior(s) are identified, then SE/SQE/PO are to meet and discuss those to ensure that scope creep did not occur.
 1. SQE will perform full stack automation tests using API/UI Automation Tools.
