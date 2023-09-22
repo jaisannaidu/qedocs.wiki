@@ -67,23 +67,27 @@ small unit under test to find the bug.
     * It is usually performed after the completion of functional and system testing of any application.
     * ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
 
-## Agile SDLC Testing Break-Down Steps
+## Highlevel Agile SDLC Testing Break-Down Steps
 _**These steps are specifically designed for Agile Scrum or Kanban.**_
 
 _SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner | PM = Product Manager | PJM = Project Manager_
 
-* SE will implement Unit and Integration tests
-* SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI against their local build
-* SQE will perform manual verification for obvious defects using identified use cases provided by PO.
-* SQE will verify all acceptance criteria for the feature have been met as described in the Story.
-* SQE will perform full stack automation tests using API/UI Automation Tools.
-* SQE will perform all unautomable manual tests as part of full integration testing.
-* SE will fix all defects deemed high priority/severity by PO or SQE.
-* SQE will validate all defects and close them out in TFS/JIRA.
-* SE/SQE will ensure that all unit, integration & E2E automation tests are passing 100%.
-* UI/UX/PO/SE/SQE should review the final UI design, usability, and features implemented for the feature complete.
-* SQE will set up exploratory testing for the team, business partners, and all interested stakeholders for acceptance of all major features.
-* SQE QA signs off on feature testing by publishing the QASO Document.
-* PO accepts feature complete.
-* PM signs off on the feature complete.
-* PJM communicates feature complete sign-off to all stakeholders
+1. SE will implement Unit and Integration tests
+1. SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI against their local build
+1. SQE will perform manual verification for obvious defects using identified use cases provided by PO.
+1. SQE will verify all acceptance criteria for the feature have been met as described in the Story.
+1. SQE will perform full stack automation tests using API/UI Automation Tools.
+1. SQE will perform all non-automated manual tests as part of full integration testing.
+1. SE will fix all defects deemed high priority/severity by PO or SQE.
+1. SQE will validate all defects and close them out in TFS/JIRA.
+1. SE/SQE will ensure that all unit, integration & E2E automation tests are passing 100%.
+1. UI/UX/PO/SE/SQE should review the final UI design, usability, and features implemented for the feature complete.
+1. SQE will set up exploratory testing for the team, business partners, and all interested stakeholders for acceptance of all major features.
+1. SQE QA signs off on feature testing by publishing the QASO Document.
+1. PO accepts feature complete.
+1. PM signs off on the feature complete.
+1. PJM communicates feature complete sign-off to all stakeholders
+
+## Detailed Sequence of Testing in Agile SDLC
+_**These are the steps that I follow to ensure that quality engineering team members adhere to the Agile process and order of execution.**_
+
