@@ -36,6 +36,10 @@ _**Tests create a feedback loop that informs the developer whether the product i
   * No developer wants to wait hours or days to find out if their change works. 
   * Sometimes the change does not work - nobody is perfect - and the feedback loop needs to run multiple times. 
   * A faster feedback loop leads to faster fixes. 
-  * If the loop is fast enough, developers may even run tests before checking in a change. 
+  * If the loop is fast enough, developers may even run tests before checking in a change.
 
+* It's reliable.
+  * No developer wants to spend hours debugging a test, only to find out it was a flaky test. 
+  * Flaky tests reduce the developer's trust in the test, and as a result, flaky tests are often ignored, even when they find real product 
+issues. 
 
