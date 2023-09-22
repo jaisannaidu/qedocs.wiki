@@ -68,11 +68,9 @@ small unit under test to find the bug.
     * ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/eb6bd002-9b33-47d2-ab94-4818520c5de5)
 
 ## Overall Agile SDLC Testing Break-Down Steps
-SE = Software Engineer
-SQE = Software Quality Engineer
-PO = Product Owner
-PM = Product Manager
-PJM = Project Manager
+_**These steps are specifically designed for Agile Scrum or Kanban.**_
+
+_SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner | PM = Product Manager | PJM = Project Manager_
 
 * SE will implement Unit and Integration tests
 * SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI against their local build
