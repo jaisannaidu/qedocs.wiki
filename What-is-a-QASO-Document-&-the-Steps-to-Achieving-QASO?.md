@@ -28,7 +28,7 @@ release. The test document will comprise of all test metrics, such as:
 
 * Review of exit criteria for QASO
   * The team needs to agree and commit to what will be the exit criteria for QASO(feature complete)
-* All features, capabilities, and defects met done done criteria
+* All features, capabilities, and defects met "done-done criteria"
   * Met acceptance criteria validation
 * Unit tests created and passing
 * Feature PR reviewed and checked into test environment
