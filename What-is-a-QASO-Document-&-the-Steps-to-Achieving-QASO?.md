@@ -51,7 +51,7 @@ release. The test document will comprise of all test metrics, such as:
   * Ensuring that both entry and exit criteria have been met
   * If anything derails this process, then they are responsible for raising red flags
 * Product owners are responsible for reviewing and validating the accuracy of the details within the QASO
-  * Since they are responsible for each and every story it makes sense for them to ensure that the details match the outcome
+  * Since they are responsible for each and every story it makes sense for them to ensure that the details match the outcome and the established acceptance criteria.
 * Project managers are responsible for ensuring that the QASO document is completed on time
   * If there are any blockers Project managers are to collaborate with the teams to unblock them
 
