@@ -4,6 +4,6 @@ _I will be authoring several quality engineering documentation that I generally 
 
 ## List of Documentation
 1. [Test Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Test-Strategy-Template)
-2. [What is a QASO Document?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document%3F)
+2. [What is a QASO Document & the Steps to Achieving It?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document-&-the-Steps-to-Achieving-QASO%3F)
 
 
