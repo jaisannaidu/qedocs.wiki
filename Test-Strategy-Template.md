@@ -100,6 +100,3 @@ _SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner |
 1. PM signs off on the feature complete.
 1. PJM communicates feature complete sign-off to all stakeholders
 
-## Detailed Sequence of Testing in Agile SDLC
-_**These are the steps that I follow to ensure that quality engineering team members adhere to the Agile process and order of execution.**_
-
