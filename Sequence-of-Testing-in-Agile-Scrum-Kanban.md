@@ -21,13 +21,64 @@
 errors, failures, and broken functionality.
     1. SQE should have provided a list of manual tests for the SE to execute before handing it over to the Quality Team.
     1. These tests basically validate all the acceptance criteria laid out in the stories.
-1. Before starting any tests against the test environments ensure that:
-    1. the test environment is updated to date with all the different dependencies and integrations
-    1. Both the front-up and back-end code should be the latest
-    1. All the browsers have been updated to the latest version of desktop and mobile
+    1. Go through all the code blocks with SE and get an explanation of how the code functions.
+    1. Review their unit and integration tests to understand how it's written and how they are verifying their code.
+1. Before starting any tests against the test environments ensure that
+    1. The test environment is updated with the latest code for all the different dependencies and integrations.
+    1. Both the front-up and back-end code should be the latest.
+    1. All the browsers have been updated to the latest version of desktop and mobile.
     1. Collaborate with SE and ensure that they are checking in stable code daily.
-    1. To ensure that SE is checking in stable code, they will need to have unit tests passing 100% for all new code that gets delivered.
+    1. To ensure that SE is checking in stable code, they will need to have unit tests passing 100% for all new and existing code that gets delivered.
     1. They can also utilize any available E2E automation tests to verify their code locally.
     1. If existing automation scripts will be impacted by the latest code, then either the SQE or SE will need to make changes to the 
 script before the feature code is checked in.
         1. This is to ensure that automation scripts will not fail.
+1. It's all about fast feedback at this point, therefore follow the happy path and execute all the high-level tests manually by doing a bit of exploratory testing.
+    1. Document all the new tests that are exposed during this process for automation later.
+    1. Log all the defects that are found during this process and alert the SEs.
+    1. Ensure that SQE/SE/PO understands the defect logging process.
+1. Verify and close defects as they are fixed and delivered to Dev-Branch or Test Environments.
+    1. If there are any changes that affect the design or the UI flow, then PO/Designers need to be consulted first before making those changes.
+1. Ensure that the entire stack is being tested, such as
+    1. Navigating across menus and pages.
+    1. Filling out forms and submitting them.
+    1. Verifying the DB for these submitted data points or wherever the data lives.
+    1. Ensure that error logs are generated for any UI failures.
+    1. Monitor UI performance and degradation as more fixes are pushed into the build.
+    1. Execute a sub-set of security-related tests
+1. Continue testing and logging defects
+    1. Keep consistent fast feedback communication with the SE and PO.
+    1. Continue to review defects and design/usability recommendations with SE, PO, and Designers.
+        1. Created defects and stories/tasks for agreed recommendation defects and design changes.
+1. Once the features are stable enough start UI and API Automation
+1. Review all automation test scripts with SE and PO to ensure that:
+    1. Correct use cases are being automated.
+    1. The flow of the tests is accurate.
+    1. Overall test coverage is established.
+1. Once automation scripts are stable and fully implemented, check it in.
+    1. All scripts should be part of daily continuous regression testing (CRT)
+    1. Integrated with CI/CD Pipeline (e.g. CircleCI).
+    1. Reports should be generated and sent to the team daily.
+1. A comprehensive testing report should be published on a daily basis that includes the following
+    1. List of total tests. Both manual and automated.
+         1. List of total tests that are failing and passing.
+         1. How long until we are done with remaining test executions
+    1. Total number of defects logged
+         1. Defects that are: open, re-opened, fixed, pending validation, validated, and closed.
+    1. Performance metrics.
+    1. Security test results.
+    1. Localization test results.
+    1. Any number of data points can be added for tracking, depending on what is important to the team and leadership.
+    1. Based on the number of defects the SQE may need to set up daily defect scrubbing meetings with the PO/PM/Designers/SEs.
+1. The daily routine for SQE will be to monitor all automation script executions via test reports.
+    1. If the tests are failing, then SQE or any member of the team should immediately investigate the failure.
+    1. If the failure is a product defect, then log it and ensure that the Team knows about it.
+    1. If it's a script failure, then determine what changed in the code and fix it & check it in
+1. Story or the feature is complete when the following items are fully implemented:
+    1. 
+
+
+
+
+
+   
