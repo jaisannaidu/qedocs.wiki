@@ -74,8 +74,10 @@ _SE = Software Engineer | SQE = Software Quality Engineer | PO = Product Owner |
 
 1. UI/UX/SE/SQE/PO to collaborate on high-fidelity mockups and validate the design of the new feature
     1. This is to ensure that if there are gaps that are identified, then POs are there to add additional scope and refine the mockups before they get into iteration planning.
-    1. This is the core team that has the most experience in existing products and is able to understand the design aspect of the product
+    1. This is the core team that has the most experience in existing products and is able to understand the design aspect of the product.
     1. SQE is there to provide their functional expertise of existing features and ask all the relevant questions to vent out the UI design with the designer. They are also there to validate any technical requirements for any new scope that gets added with the SE and PO.
+    1. SQE also documents all the high-level test scenarios by collaborating with the team. 
+    1. This will provide concrete examples of end-to-end flows that the business wants and validate the design and acceptance criteria created by the Designers and PO.
 1. SE will implement & execute Unit and Integration tests as part of feature implementation
 1. SE will also perform basic tests manually to detect obvious issues & defects via POSTMAN or UI (or any other tools) against their local build
 1. SQE will perform exploratory manual tests to verify for obvious defects using identified use cases provided by PO.
