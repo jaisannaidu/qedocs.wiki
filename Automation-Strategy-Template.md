@@ -1,6 +1,6 @@
 _**The goal of the Automation Strategy is to define a strategy that provides the most value for our Automation Investment.**_
 
-### Problem Statements
+### Problem Statements and the Approach
 * How do we differentiate what to test between API and UI Testing for a feature?
   * UI: Focus on UI behavior and the elements on the page.
   * API: Focus on business logic and data validation.
