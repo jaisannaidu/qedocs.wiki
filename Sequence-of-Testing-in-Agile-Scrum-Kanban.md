@@ -79,7 +79,33 @@ script before the feature code is checked in.
        1. Exceptions are features that have been either deemed not MVPs or have been removed from the initial scope.
        1. Stories have been created and moved out of the current Release.
     1. All unit, integration, and E2E automation have been implemented and integrated into CI/CD pipeline for Continous Regression Testing (CRT).
-
+    1. All defects have been:
+       1. Fixed
+       1. Delivered
+       1. Verified
+       1. Closed
+    1. Exploratory testing (XT) has been conducted for Business & Team Acceptance
+       1. SQE will coordinate and host the XT Testing.
+       1. Any design recommendations during XT have been reviewed by PO and stories/tasks created.
+       1. Any new changes should be implemented and have to go through the cycle.
+       1. All defects should be logged by the team members who found them after reviewing them with PO/SQE/SE.
+    1. Review the final design with the UI/UX Designer for final approval.
+       1. PO/SE/SQE should be part of this discussion.
+    1. SQE signs off on the features and publishes the QASO Document.
+    1. PO acceptances the features.
+1. Ensure that all tracking items have been marked "done" in TFS, such as:
+    1. Analysis/Spikes
+    1. Defects
+    1. Tasks
+    1. Stories
+    1. Features
+    1. Time has been inputted
+1. All feature documentation has been reviewed and published.
+1. Deployment plan to production has been reviewed and published.
+1. Deploy the features to production
+    1. SQE to lead the post-production validations
+1. Monitor the error logs and any feedback from clients
+    1. Quickly mobilize key team members to fix any issues that arise after post-production
 
 
 
