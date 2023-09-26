@@ -4,7 +4,7 @@ _I will be authoring several quality engineering documentation that I generally 
 
 ## List of Documentation
 1. [Test Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Test-Strategy-Template)
-3. [Sequence of Testing in Agile Scrum or Kanban](https://github.com/jaisannaidu/qedocs/wiki/Sequence-of-Testing-in-Agile-Scrum-Kanban)
-2. [What is a QASO Document & the Steps to Achieving It?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document-&-the-Steps-to-Achieving-QASO%3F)
+2. [Sequence of Testing in Agile Scrum or Kanban](https://github.com/jaisannaidu/qedocs/wiki/Sequence-of-Testing-in-Agile-Scrum-Kanban)
+3. [What is a QASO Document & the Steps to Achieving It?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document-&-the-Steps-to-Achieving-QASO%3F)
 
 
