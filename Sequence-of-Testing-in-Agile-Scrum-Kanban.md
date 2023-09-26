@@ -30,4 +30,4 @@ errors, failures, and broken functionality.
     1. They can also utilize any available E2E automation tests to verify their code locally.
     1. If existing automation scripts will be impacted by the latest code, then either the SQE or SE will need to make changes to the 
 script before the feature code is checked in.
-      1. This is to ensure that automation scripts will not fail.
+        1. This is to ensure that automation scripts will not fail.
