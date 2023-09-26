@@ -3,8 +3,8 @@
 ## Sequence of Testing
 
 1. Collaborate with PO/UI/UX Designers on the feature UI Mock-ups and vent out any gaps. 
-    1. Provide as much information to the designers and PO so that they are able to make the relevant decisions. 
-    1. Information such as functional behavior on the front-end and back-end.
+    1. Provide as much product detailed information to the designers and PO so that they are able to make the relevant decisions. 
+    1. Information such as functional behavior and technical details on the front-end and back-end.
     1. Or ideate on new behavior and confirm how it may impact the existing features.
     1. The main idea behind this early meeting with the designers and PO is to ask all the important feature behavioral questions by the SQE.
     1. Help the PO break down features into reasonable stories.
