@@ -74,8 +74,11 @@ script before the feature code is checked in.
     1. If the tests are failing, then SQE or any member of the team should immediately investigate the failure.
     1. If the failure is a product defect, then log it and ensure that the Team knows about it.
     1. If it's a script failure, then determine what changed in the code and fix it & check it in
-1. Story or the feature is complete when the following items are fully implemented:
-    1. 
+1. The story or the feature is complete when the following items are fully implemented:
+    1. Acceptance criteria have been met for all stories or exceptions have been made and documented.
+       1. Exceptions are features that have been either deemed not MVPs or have been removed from the initial scope.
+       1. Stories have been created and moved out of the current Release.
+    1. All unit, integration, and E2E automation have been implemented and integrated into CI/CD pipeline for Continous Regression Testing (CRT).
 
 
 
