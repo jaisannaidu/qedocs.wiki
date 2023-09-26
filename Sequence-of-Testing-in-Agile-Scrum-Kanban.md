@@ -1,5 +1,7 @@
 **_These are the steps that I established and followed to ensure that quality engineering team members adhere to the Quality Agile process and order of execution. These steps can be changed based on what the team wants to follow as per their Agile charter._**
 
+## Sequence of Testing
+
 1. Collaborate with PO/UI/UX Designers on the feature UI Mock-ups and vent out any gaps. 
     1. Provide as much information to the designers and PO so that they are able to make the relevant decisions. 
     1. Information such as functional behavior on the front-end and back-end.
@@ -19,3 +21,13 @@
 errors, failures, and broken functionality.
     1. SQE should have provided a list of manual tests for the SE to execute before handing it over to the Quality Team.
     1. These tests basically validate all the acceptance criteria laid out in the stories.
+1. Before starting any tests against the test environments ensure that:
+    1. the test environment is updated to date with all the different dependencies and integrations
+    1. Both the front-up and back-end code should be the latest
+    1. All the browsers have been updated to the latest version of desktop and mobile
+    1. Collaborate with SE and ensure that they are checking in stable code daily.
+    1. To ensure that SE is checking in stable code, they will need to have unit tests passing 100% for all new code that gets delivered.
+    1. They can also utilize any available E2E automation tests to verify their code locally.
+    1. If existing automation scripts will be impacted by the latest code, then either the SQE or SE will need to make changes to the 
+script before the feature code is checked in.
+      1. This is to ensure that automation scripts will not fail.
