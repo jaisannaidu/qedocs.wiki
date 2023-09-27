@@ -17,8 +17,46 @@ As discussed in the test strategy here is a look at the test Prymid again:
 ![image](https://github.com/jaisannaidu/qedocs/assets/52753342/736249cd-7395-4ce6-8a48-dc7503a1e207)
 
 ## Guidelines for UI Automation
-## Do's
-1. Work with the developer to understand how the UI is being integrated with the API.
+### Do's
+1. The UI Automation framework will be based on the Page Object Model, also known as POM.
+    1. POM is a design pattern that creates an object repository for storing all web elements/functions. It helps reduce code duplication and improves test case maintenance.
+1. Work with the designer and UI developer to understand how the UI flows and how it is being integrated with the API.
+    1. Ensure 100% API test coverage has been established.
+    1. Study the UI Mockups and validate that it does not have any flaws.
+1. Work with the developer to understand what may cause UI failures.
+    1. Third-party upgrade impact.
+    1. Common component change.
+    1. UI dependencies and their impact.
+        1. Ex. Changes in Tasks impacting Status Report.
+    1. Browser sensitivity.
+1. Understand the difference between data setup and test objective.
+    1. Utilize an existing dataset or direct API injection to create data
+1. Design the test script for the feature
+    1. Add reusable methods/selectors in the .po files
+    1. Ensure every "it" block is a valid design step with proper assertions
+    1. Every action must be followed by an expected statement or expected condition, when necessary.
+    1. Automate capabilities to cover every UI element and its behavior to maximize UI automation testing.
+    1. Ensure that each function is simple and small in size for maintainability.
+    1. Distinguish between smoke/sanity and functional UI tests.
+        1. ex: blueprint.modules.smoke.spec.js / TCID:65401 - Blueprints - Administration - Modules - Modules CRUD Operations
+    1. If the product is based on security permissions, then automate UI impact by Role based security privileges
+        1. Ex. Test the ability of a user who can edit and can not edit RM Grids.
+        1. Test the ability of a user who can add team members and can not add team members to a Project.
+    1. Design the test scripts in a manner in which they are simple, readable, debuggable, and maintainable.
+    1. Always teardown and clean up after each script. The script should always be re-runnable, and work together with other scripts without collision.
+    1. Revert the data back to its original state or delete the data created within the script in the teardown section of the script.
+    1. Always refer to the automation framework documentation for best practices.
+1. Look for opportunities to enhance existing scripts instead of writing new ones for feature enhancements.
+
+### Don'ts
+
+
+
+
+
+
+
+
 
 
 
