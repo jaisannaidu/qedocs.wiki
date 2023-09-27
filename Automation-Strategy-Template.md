@@ -49,6 +49,18 @@ As discussed in the test strategy here is a look at the test Prymid again:
 1. Look for opportunities to enhance existing scripts instead of writing new ones for feature enhancements.
 
 ### Don'ts
+1. Avoid automating time-consuming data setup or data that can be quickly generated via API setup.
+1. Avoid test automation redundancy for common UI components.
+    1. You may need to talk to UI Architects, Developers, and cross-team members if you do not understand the test coverage for these components.
+    1. Confirm and understand what are the common UI components that are being reused across the application.
+1. Avoid the use of browser.wait().
+1. Avoid automating functional end-to-end integration Flows using UI framework.
+    1. Such as lengthy persona-based E2E.
+    1. These can be done using API tests or broken into smaller chunks
+
+
+
+
 
 
 
