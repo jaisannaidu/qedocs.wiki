@@ -12,12 +12,12 @@ _**Every Client, Every Time, No Excuses**_
 1. Help create great habits by assisting developers in understanding what they can improve on by examining their faults and discussing opportunities for improvement.
 1. Great habits such as code reviews should not become automatic but should be performed diligently by carefully examining every line of code.
 1. Unit tests should be written so that they are effective and impactful in exposing mistakes and improving the design of the overall code.
-1. Promote productivity by providing developers with testing.
-    1. methods
-    1. strategies
+1. Promote productivity by providing developers with testing guidelines in:
+    1. test methods
+    1. test strategies
     1. impactful test scenarios
     1. testing tools
-    1. impactful automation
+    1. impactful automation strategies
 1. Adapt and change with the tech stack.
    1. New technology can help make us productive and efficient, therefore it's important for us to adapt and change.
 
@@ -42,14 +42,14 @@ _**Every Client, Every Time, No Excuses**_
     1. This technique can eliminate downtime due to app deployment. In addition, blue-green deployment reduces risk: if something unexpected happens with your new version on Green, you can immediately roll back to the last version by switching back to Blue.
 1. Establish a daily test environment build deployment process so, that all teams are able to continuously test each other's code.
 
-### Continuous Process Improvement and Adaption
+### Continuous Process Improvement and Adaptation
 1. Adapting the agile mindset.
 1. Fast feedback.
 1. Accountability.
 1. Quality metrics to measure success.
 1. Quality criteria.
-1. QASO Adaption.
-1. Research quality-related tools and adaption methods.
+1. Quality Sign-Off Adaptation.
+1. Research quality-related tools and adaptation methods.
 
 ### Continuous Training and Self-improvement
 1. Improve coding skills.
