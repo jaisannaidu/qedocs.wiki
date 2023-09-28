@@ -3,6 +3,8 @@
 _**The purpose of the Quality Vision is to provide an insight into where we want product quality to be. Every purpose statement listed on this page will be dependent on collaboration between every member of the team. For the most part, the ownership and management of these will rely solely on Quality Engineers.**_
 
 ## Quality Vision
+_**Every Client, Every Time, No Excuses**_
+
 ### Continuous Developer Improvement
 1. Improve the quality of code at the source.
     1. Ensure that coding best practices are being established by every developer that is producing code, which may or can impact our "Clients" or the "Team".
@@ -56,11 +58,42 @@ _**The purpose of the Quality Vision is to provide an insight into where we want
 1. Learn about User-Experience.
     1. Improve UI designs.
     1. Improve usability design.
-    1. Improve user understanding of product usgage, so that it can be applied to our product design.
-        1. Shadowing business partners
-    1. Analysis and review client feedback.
+    1. Improve user understanding of product usage, so that it can be applied to our product design.
+        1. Shadowing business partners.
+    1. Analysis and review of client feedback.
 
 ### Continuous Documentation Process
+1. Document all important aspects of Quality that will benefit us in understanding the quality process.
+1. Spell out every detail for improved clarity and understanding.
+
+### Continuous Team Collaboration
+1. Conduct team acceptance via exploratory testing.
+1. Provide expert advice on product improvement.
+1. Early product collaboration.
+    1. Reviewing design UI mockups/conversation mockups and providing fast feedback.
+1. Help improve overall coding habits.
+1. Review everything that is relevant to quality.
+    1. Conduct peer reviews of:
+        1. Features
+        1. Stories
+        1. Tasks
+        1. Test Strategies
+        1. Test Plan
+        1. Test Scenarios
+        1. Test Cases
+        1. Automation Test Scripts
+        1. Unit Tests
+        1. UI Design
+        1. Product Architecture
+1. Be involved in all engineering conversations.
+1. Ensure that a quality voice is present in all product-related conversations.
+
+### Continuous Attitude Adjustment
+1. Be humble, show empathy, show care, be transparent but most importantly be honest.
+1. Be genuine, be true to yourself, be critical, but most importantly be understanding.
+1. Set goals, create great habits, have fun, but most importantly focus on the quality system. 
+1. Be process-driven, think out of the box, be creative, but most importantly focus on the quality.
+1. Every Client, Every Time, No Excuses
 
 
 
