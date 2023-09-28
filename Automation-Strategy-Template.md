@@ -68,6 +68,19 @@ As discussed in the test strategy here is a look at the test Prymid again:
     1. Avoid duplication.
 1. Do not write a test that is not re-runable.
 
+## Guidelines for API Automation
+1. Work with the developer to understand how the UI is being integrated with the API.
+    1. Understand the API test coverage for the microservice layers.
+1. Automate all supported/unsupported VERBS for private/public APIs.
+    1. Automate all the supported fields and their constraints (Required, Unique, Size, datatype mismatch)
+    1. HTTP verbs: There are 5 basic request patterns that apply to most endpoints, and these are based on the HTTP verbs. The basic request patterns are: 
+        1. Retrieve a single item (GET)
+        1. Retrieve a list of items (GET)
+        1. Create an item (POST)
+        1. Update an item (PUT)
+        1. Delete an item (DELETE)
+
+        
 
 
 
