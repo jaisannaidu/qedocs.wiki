@@ -57,6 +57,21 @@ during exploratory testing, and the use case or scenario does not have a corresp
    1. Root cause will be determined by the development engineer resolving the issue who should populate this field. If you are aware of the probable root cause of the failure, make a note of it in the 'Description' field.
 1. **Impact Analysis**
    1. This field will be populated by the Feature Dev. The engineer who will fix the bug. Information in this field shall be used by Feature QA Engineers during the bug verification process.
+1. **QA Validation Closing Comments Template**
+   1. Please use the following template example for all QA defect closures.
+       1. QA Bug Validation Closing Comments:
+           1. Test Server:
+           1. Build Used:
+           1. Browsers Used:
+       1. Validation Comments:
+           1. Validated STRs
+           1. GAP Coverage: Add a Test Case and automate it if possible.
+           1. End Results: Pass or Fail
+
+
+
+
+
 
 
 
