@@ -27,7 +27,7 @@ As discussed in the test strategy here is a look at the test Prymid again:
     1. Third-party upgrade impact.
     1. Common component change.
     1. UI dependencies and their impact.
-        1. Ex. Changes in Tasks impacting Status Report.
+        1. e.g. Changes in Tasks impacting Status Report.
     1. Browser sensitivity.
 1. Understand the difference between data setup and test objective.
     1. Utilize an existing dataset or direct API injection to create data
@@ -38,9 +38,9 @@ As discussed in the test strategy here is a look at the test Prymid again:
     1. Automate capabilities to cover every UI element and its behavior to maximize UI automation testing.
     1. Ensure that each function is simple and small in size for maintainability.
     1. Distinguish between smoke/sanity and functional UI tests.
-        1. ex: blueprint.modules.smoke.spec.js / TCID:65401 - Blueprints - Administration - Modules - Modules CRUD Operations
+        1. e.g. blueprint.modules.smoke.spec.js / TCID:65401 - Blueprints - Administration - Modules - Modules CRUD Operations
     1. If the product is based on security permissions, then automate UI impact by Role based security privileges
-        1. Ex. Test the ability of a user who can edit and can not edit RM Grids.
+        1. e.g. Test the ability of a user who can edit and can not edit RM Grids.
         1. Test the ability of a user who can add team members and can not add team members to a Project.
     1. Design the test scripts in a manner in which they are simple, readable, debuggable, and maintainable.
     1. Always teardown and clean up after each script. The script should always be re-runnable, and work together with other scripts without collision.
@@ -56,7 +56,24 @@ As discussed in the test strategy here is a look at the test Prymid again:
 1. Avoid the use of browser.wait().
 1. Avoid automating functional end-to-end integration Flows using UI framework.
     1. Such as lengthy persona-based E2E.
-    1. These can be done using API tests or broken into smaller chunks
+    1. These can be done using API tests or broken into smaller UI tests.
+    1. The longer the test the harder it is to maintain and debug failures.
+1. Avoid adding test IDs for every UI element.
+    1. Only add test IDS when required for the UI element.
+1. Avoid bulking up the UI automation suite. 
+    1. It is a maintenance hazard.
+    1. It can take a long time to finish executing.
+    1. Tests need to be fast. Since the whole goal for automation is fast feedback.
+    1. Avoid automating every single test permutation. Only select the most impactful and wide coverage areas of the component.
+    1. Avoid duplication.
+1. Do not write a test that is not re-runable.
+
+
+
+
+
+
+
 
 
 
