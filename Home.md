@@ -7,5 +7,6 @@ _I will be authoring several quality engineering documentation that I generally 
 2. [Automation Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Automation-Strategy-Template)
 3. [Sequence of Testing in Agile Scrum or Kanban](https://github.com/jaisannaidu/qedocs/wiki/Sequence-of-Testing-in-Agile-Scrum-Kanban)
 4. [What is a QASO Document & the Steps to Achieving It?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document-&-the-Steps-to-Achieving-QASO%3F)
+5. [Defect Logging Template](https://github.com/jaisannaidu/qedocs/wiki/Defect-Logging-Template)
 
 
