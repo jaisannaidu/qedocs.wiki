@@ -20,5 +20,19 @@ _**The purpose of the Quality Vision is to provide an insight into where we want
    1. New technology can help make us productive and efficient, therefore it's important for us to adapt and change.
 
 ### Continuous Regression Testing
+1. Both UI and API automation are to be executed daily when code changes have been deployed.
+1. Daily routine of reviewing/analyzing the automation execution report for failures.
+    1. Manually reproducing failed automated test scripts.
+    1. Determining if the failed scripts are due to product regression defects or script defects.
+1. Logging product defects that were exposed via automation
+1. Fixing failed scripts and checking them in
+1. Continuous performance testing and measurement over time
+1. Continuous security testing
+1. Continuous accessibility testing
+1. Continuous localization and internationalization testing
+1. Create a mobile automation framework for regressions
+
+### Continuous Test Environment
+
 
 
