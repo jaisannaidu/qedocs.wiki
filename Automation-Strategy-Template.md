@@ -69,6 +69,7 @@ As discussed in the test strategy here is a look at the test Prymid again:
 1. Do not write a test that is not re-runable.
 
 ## Guidelines for API Automation
+### Do's
 1. Work with the developer to understand how the UI is being integrated with the API.
     1. Understand the API test coverage for the microservice layers.
 1. Automate all supported/unsupported VERBS for private/public APIs.
@@ -79,6 +80,28 @@ As discussed in the test strategy here is a look at the test Prymid again:
         1. Create an item (POST)
         1. Update an item (PUT)
         1. Delete an item (DELETE)
+1. Automate all business rules and error validations.
+    1. e.g. Task Finish Date impact to Project Finish Date.
+1. Automate Data Validations.
+    1. e.g. Filter permutations and combinations for private API's like ResourceAllocation and Investment Allocations.
+1. Automate all authentication/authorization behaviors.
+    1. e.g. Use users with - global, instance, and OBS rights to test authorization behaviors.
+1. Automate Integration flows.
+    1. e.g. Blueprint Administration impact on ProjectTiles.
+1. Look for opportunities to enhance existing scripts instead of writing new ones for feature enhancements.
+
+### Don'ts
+1. Avoid the use of time-consuming data injection wherever applicable
+    1. Use a smaller size data setup to speed up tests.
+1. Avoid creating large tests that require a lot of data setup and teardown of that data.
+1. Do not automate all operators and complex filter conditions.
+1. Avoid limiting the test scripts to the use of only an admin user.
+    1. It's important to simulate real-life user permission scenarios.
+1. Do not write a test that is not re-runable.
+
+
+
+
 
         
 
