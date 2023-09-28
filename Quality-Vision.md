@@ -61,6 +61,7 @@ _**Every Client, Every Time, No Excuses**_
     1. Improve user understanding of product usage, so that it can be applied to our product design.
         1. Shadowing business partners.
     1. Analysis and review of client feedback.
+1. Become the technical and functional expert of the product.
 
 ### Continuous Documentation Process
 1. Document all important aspects of Quality that will benefit us in understanding the quality process.
