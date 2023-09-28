@@ -67,8 +67,16 @@ during exploratory testing, and the use case or scenario does not have a corresp
            1. Validated STRs
            1. GAP Coverage: Add a Test Case and automate it if possible.
            1. End Results: Pass or Fail
-
-
+1. **Developer Template before checking in change set - add this as a Comment on the bug**
+    1. PR URL:
+    1. Rationale: 
+       1. Description of why you made the change the way you did; explain your approach.
+    1. Files affected:
+       1. List of files you changed
+    1. Tests:
+       1. Describe what you did to test your fix
+    1. Functional Impact:
+       1. Provide testing suggestions
 
 
 
