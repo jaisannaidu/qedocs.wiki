@@ -8,12 +8,12 @@ _**Following is an example of what to input for specific fields with a defect(bu
     1. Values will range from P0, P1, P2, P3, P4 and etc. P0 is a stop-ship defect or an error that renders a Product inoperative or causes such Product to fail catastrophically and requires immediate attention.
 1. Severity: Severity rates the impact of a bug on the perceived quality of the product. Therefore, it's important to be clear how the severity of bugs is assigned.
     1. Values will range from S0, S1, S2, S3, S4 and etc. S0 affects critical data or functionality and leaves users with no workaround.
-**Component(s)**: Product component where the bug is found.
-**Affected Version(s)**: Original release in which the bug was introduced and/or the release you found the bug.
-**Fix Version(s)**: Do not select any value until your Team triages the bug.
+1. **Component(s)**: Product component where the bug is found.
+1. **Affected Version(s)**: Original release in which the bug was introduced and/or the release you found the bug.
+1. **Fix Version(s)**: Do not select any value until your Team triages the bug.
     1. This field will be used by development engineers to either schedule a fix for the bug while it is in unresolved status or mark versions
 the bug has been fixed after it has been resolved.
-**Reporter**: Auto-populated with logged-on user's name
+1. **Reporter**: Auto-populated with logged-on user's name
 
 
 
