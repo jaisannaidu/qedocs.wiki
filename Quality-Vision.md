@@ -33,6 +33,34 @@ _**The purpose of the Quality Vision is to provide an insight into where we want
 1. Create a mobile automation framework for regressions
 
 ### Continuous Test Environment
+1. Implement Blue-Green deployment
+    1. Blue-green deployment is a technique that reduces downtime and risk by running two identical production environments called Blue and Green.
+    1. As you prepare a new version of your software, deployment and the final stage of testing take place in an environment that is not live: in this example, Green. 
+    1. Once you have deployed and fully tested the software in Green, you switch the router so all incoming requests now go to Green instead of Blue. Green is now live, and Blue is idle.
+    1. This technique can eliminate downtime due to app deployment. In addition, blue-green deployment reduces risk: if something unexpected happens with your new version on Green, you can immediately roll back to the last version by switching back to Blue.
+1. Establish a daily test environment build deployment process so, that all teams are able to continuously test each other's code.
+
+### Continuous Process Improvement and Adaption
+1. Adapting the agile mindset.
+1. Fast feedback.
+1. Accountability.
+1. Quality metrics to measure success.
+1. Quality criteria.
+1. QASO Adaption.
+1. Research quality-related tools and adaption methods.
+
+### Continuous Training and Self-improvement
+1. Improve coding skills.
+    1. To become an efficient Automator.
+1. Whenever possible be enrolled in a self-learning course.
+1. Learn about User-Experience.
+    1. Improve UI designs.
+    1. Improve usability design.
+    1. Improve user understanding of product usgage, so that it can be applied to our product design.
+        1. Shadowing business partners
+    1. Analysis and review client feedback.
+
+### Continuous Documentation Process
 
 
 
