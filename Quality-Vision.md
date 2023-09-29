@@ -91,7 +91,7 @@ _**Every Client, Every Time, No Excuses**_
 
 ### Continuous Attitude Adjustment
 1. Be humble, show empathy, show care, be transparent but most importantly be honest.
-1. Be genuine, be true to yourself, be critical, but most importantly be understanding.
+1. Be genuine, be true to yourself, be thoughtfully critical, but most importantly be understanding.
 1. Set goals, create great habits, have fun, but most importantly focus on the quality system. 
 1. Be process-driven, think out of the box, be creative, but most importantly focus on the quality.
 1. Every Client, Every Time, No Excuses
