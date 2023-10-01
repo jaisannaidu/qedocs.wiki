@@ -2,7 +2,7 @@ _Welcome to Jaisan's Quality Documentation. If you like what you see please send
 
 _I will be authoring several quality engineering documentation that I generally follow and adapt based on the product and team I am working for. These documentation are based on Web Applications and follow Agile SDLC. These processes and ideas have been honed over 20 years of functional manual and automation testing done against large enterprise and small startup web products. For example Call Routing, Project Management, and ChatBot Products._
 
-## List of Documentation
+## Table of Contents
 1. [Introducing The Tester of Today](https://github.com/jaisannaidu/qedocs/wiki/Introducing-The-Tester-of-Today)
 2. [Quality Vision](https://github.com/jaisannaidu/qedocs/wiki/Quality-Vision)
 3. [Test Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Test-Strategy-Template)
