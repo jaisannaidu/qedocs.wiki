@@ -27,10 +27,10 @@ Consider the tool’s popularity, user community, and availability of resources 
 ### Compare Features
 Compare the features of each tool to see which ones meet your criteria and offer additional benefits.
 
-### Integrations
+### Integration Checks
 You don’t have to abandon all your other frameworks for other tasks when you get a new web testing tool. Consider the tool’s compatibility with your existing ones and the ease of integrating with your test management or continuous integration tools.
 
-### Consider Cost
+### Compare Cost
 Compare the costs of each tool, including any licensing fees, maintenance costs, and technical support costs, to determine the total cost of ownership. Keep in mind that it will always take some initial investment for long-term results. So, don’t get hung up on any upfront costs.
 
 ### Pick the Tool
