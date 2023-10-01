@@ -38,10 +38,10 @@ Based on the evaluation and comparison, pick the web testing tool that best suit
 
 ## Available Web Automation Tools
 ### Cypress
-[Cypress](https://www.cypress.io/)is a JavaScript-based [end-to-end testing](https://www.lambdatest.com/learning-hub/end-to-end-testing) framework for web applications. It provides a modern API for writing tests and a user-friendly interface for debugging tests.
+[Cypress](https://www.cypress.io/) is a JavaScript-based end-to-end testing framework for web applications. It provides a modern API for writing tests and a user-friendly interface for debugging tests.
 
 ### Playwright
-[Playwright](https://playwright.dev/)is an open-source web automation tool with an easy-to-use HTML form-based user interface with powerful features like parameterized URL capabilities, record and playback features for user interactions, and more.
+[Playwright](https://playwright.dev/) is an open-source web automation tool with an easy-to-use HTML form-based user interface with powerful features like parameterized URL capabilities, record and playback features for user interactions, and more.
 
 
 
