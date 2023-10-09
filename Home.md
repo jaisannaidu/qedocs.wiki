@@ -6,11 +6,12 @@ _I will be authoring several quality engineering documentation that I generally 
 1. [Introducing The Tester of Today](https://github.com/jaisannaidu/qedocs/wiki/Introducing-The-Tester-of-Today)
 2. [Quality Vision](https://github.com/jaisannaidu/qedocs/wiki/Quality-Vision)
 3. [Quality Criteria for Feature Complete](https://github.com/jaisannaidu/qedocs/wiki/Quality-Criteria-for-Feature-Complete)
-4. [Test Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Test-Strategy-Template)
-5. [Automation Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Automation-Strategy-Template)
-6. [How to Pick a Web Automation Tool?](https://github.com/jaisannaidu/qedocs/wiki/How-to-Pick-a-Web-Automation-Tool%3F)
-7. [Sequence of Testing in Agile Scrum or Kanban](https://github.com/jaisannaidu/qedocs/wiki/Sequence-of-Testing-in-Agile-Scrum-Kanban)
-8. [What is a QASO Document & the Steps to Achieving It?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document-&-the-Steps-to-Achieving-QASO%3F)
-9. [Defect Logging Template](https://github.com/jaisannaidu/qedocs/wiki/Defect-Logging-Template)
+4. [Quality Criteria for Production Deployment](https://github.com/jaisannaidu/qedocs/wiki/Quality-Criteria-for-Production-Deployment)
+5. [Test Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Test-Strategy-Template)
+6. [Automation Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Automation-Strategy-Template)
+7. [How to Pick a Web Automation Tool?](https://github.com/jaisannaidu/qedocs/wiki/How-to-Pick-a-Web-Automation-Tool%3F)
+8. [Sequence of Testing in Agile Scrum or Kanban](https://github.com/jaisannaidu/qedocs/wiki/Sequence-of-Testing-in-Agile-Scrum-Kanban)
+9. [What is a QASO Document & the Steps to Achieving It?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document-&-the-Steps-to-Achieving-QASO%3F)
+10. [Defect Logging Template](https://github.com/jaisannaidu/qedocs/wiki/Defect-Logging-Template)
 
 
