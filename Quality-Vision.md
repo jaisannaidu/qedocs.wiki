@@ -3,7 +3,7 @@
 _**The purpose of the Quality Vision is to provide an insight into where we want product quality to be. Every purpose statement listed on this page will be dependent on collaboration between every member of the team. For the most part, the ownership and management of these will rely solely on Quality Engineers.**_
 
 ## Quality Vision
-_**Every Client, Every Time, No Excuses**_
+_**Every Client, Every Time, No Excuses!**_
 
 ### Continuous Developer Improvement
 1. Improve the quality of code at the source.
