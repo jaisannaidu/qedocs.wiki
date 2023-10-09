@@ -5,7 +5,7 @@ _I will be authoring several quality engineering documentation that I generally 
 ## Table of Contents
 1. [Introducing The Tester of Today](https://github.com/jaisannaidu/qedocs/wiki/Introducing-The-Tester-of-Today)
 2. [Quality Vision](https://github.com/jaisannaidu/qedocs/wiki/Quality-Vision)
-3. [Quality Criteria for Feature Complete](https://github.com/jaisannaidu/qedocs/wiki/Quality-Criteria-for-Feature-Complete)
+3. [Quality Criteria for Code Freeze (Fea](https://github.com/jaisannaidu/qedocs/wiki/Quality-Criteria-for-Code-Freeze-(Feature-Complete))
 4. [Quality Criteria for Production Deployment](https://github.com/jaisannaidu/qedocs/wiki/Quality-Criteria-for-Production-Deployment)
 5. [Test Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Test-Strategy-Template)
 6. [Automation Strategy Template](https://github.com/jaisannaidu/qedocs/wiki/Automation-Strategy-Template)
