@@ -1,6 +1,6 @@
 _Welcome to Jaisan's Quality Documentation. If you like what you see please send me an email at jaisan.naidu@gmail.com for permission for personal usage. Thanks._
 
-_I will be authoring several quality engineering documentation that I generally follow and adapt based on the product and team I am working for. These documentation are based on Web Applications and follow Agile SDLC. These processes and ideas have been honed over 20 years of functional manual and automation testing done against large enterprise and small startup web products. For example Call Routing, Project Management, and ChatBot Products._
+_I will be authoring several quality engineering documentation that I generally follow and adapt based on the product and team I am working for. These documentation are based on Web Applications and follow Agile SDLC. These processes and ideas have been honed over 20 years of functional manual and automation testing done against large enterprise and small startup web products. For example Siemens Call Routing, Clarity PPM:Project Management, and Rocket Mortgage Liv ChatBot Products._
 
 ## Table of Contents
 1. [Introducing The Tester of Today](https://github.com/jaisannaidu/qedocs/wiki/Introducing-The-Tester-of-Today)
