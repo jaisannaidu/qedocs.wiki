@@ -1,5 +1,5 @@
 ## Overview
-_**Writing test cases is an important skill for quality assurance professionals, as it helps them verify the functionality and reliability of software applications. There are different types of test cases, such as **_
+_**Writing test cases is an important skill for quality assurance professionals, as it helps them verify the functionality and reliability of software applications. There are different types of test cases, such as 
 1. functional (UI/API), 
 1. non-functional, 
 1. performance, 
