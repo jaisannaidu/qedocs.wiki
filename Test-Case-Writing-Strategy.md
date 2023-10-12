@@ -73,3 +73,6 @@ _**The above steps can be created for manual testing, but it's a time-consuming 
 1. Be ready to fine-tune these test cases as soon as you start exploratory testing.
     1. Use the list of test cases as your checklist, when manually verifying each capability.
     1. This is where you will see the actual behavior and where you fine-tune the test cases and make them ready for automation.
+>
+
+_**These are some of the tips that can help you write effective test cases that can identify and report any errors or issues in the software applications.**_
