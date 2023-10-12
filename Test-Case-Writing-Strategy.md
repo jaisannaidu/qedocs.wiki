@@ -12,5 +12,6 @@ _**Writing test cases is an important skill for quality assurance professionals,
 1. conversational,
 1. unit, 
 1. integration,
+> 
 _**that serve different purposes in testing. Some of the best practices for writing test cases are:**_
 
