@@ -1,5 +1,5 @@
 ## Overview
-**_Writing test cases is an important skill for quality assurance professionals, as it helps them verify the functionality and reliability of software applications. There are different types of test cases, such as_** 
+**_Writing test cases is an important skill for quality assurance professionals, as it helps them verify the functionality and reliability of software applications. There are different types of test cases, such as the list below, that serve different purposes in testing._** 
 1. functional (UI/API), 
 1. non-functional, 
 1. performance, 
@@ -13,7 +13,8 @@
 1. unit, 
 1. integration,
 > 
-_**that serve different purposes in testing. Some of the best practices for writing test cases are:**_
+
+## Best Practices for Writing Manual Test Cases:
 
 1. Use a clear and consistent format for test cases, such as a template or a spreadsheet, or a test case repository tool such as HPALM or TFS, that includes fields like test case ID, title, description, steps, expected results, actual results, and status.
 
@@ -25,6 +26,8 @@ _**that serve different purposes in testing. Some of the best practices for writ
 
 1. Review and update test cases regularly to ensure they are relevant and accurate. Involve other stakeholders, such as developers, business analysts, and customers, in the review process to get feedback and suggestions. Incorporate any changes or enhancements in the software into the test cases.
 >
+
+## Process of Ideating, Writing, Collaborating, Reviewing, and Finalizing test cases for Automation
 
 _**The above steps can be created for manual testing, but it's a time-consuming process. As it requires you to write detailed steps. Below I will try to simplify the process so that it can be used for both manual executions, but also the end goal of automating the test cases immediately after the feature is stable enough.**_
 
