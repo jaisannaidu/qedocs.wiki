@@ -14,5 +14,5 @@ _I will be authoring several quality engineering documentation that I generally 
 9. [Sequence of Testing in Agile Scrum or Kanban](https://github.com/jaisannaidu/qedocs/wiki/Sequence-of-Testing-in-Agile-Scrum-Kanban)
 10. [What is a QASO Document & the Steps to Achieving It?](https://github.com/jaisannaidu/qedocs/wiki/What-is-a-QASO-Document-&-the-Steps-to-Achieving-QASO%3F)
 11. [Defect Logging Template](https://github.com/jaisannaidu/qedocs/wiki/Defect-Logging-Template)
-
+12. [Test Case Writing Strategy](https://github.com/jaisannaidu/qedocs/wiki/Test-Case-Writing-Strategy)
 
